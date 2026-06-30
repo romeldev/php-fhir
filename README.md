@@ -14,7 +14,7 @@ composer require romeldev/php-fhir
 <?php
 require 'vendor/autoload.php';
 
-use RomelDev\FHIR\R4\FHIRResource\FHIRPatient;
+use RomelDev\FHIR\R4\FHIRResource\FHIRDomainResource\FHIRPatient;
 use RomelDev\FHIR\R4\FHIRElement\FHIRHumanName;
 use RomelDev\FHIR\R4\FHIRElement\FHIRString;
 use RomelDev\FHIR\R4\FHIRElement\FHIRDate;
