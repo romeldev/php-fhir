@@ -1,0 +1,10 @@
+# Generator source (dev only, not part of package)
+generator/vendor/
+generator/composer.lock
+
+# FHIR XSD schemas (downloaded)
+input/
+
+# OS files
+.DS_Store
+Thumbs.db
