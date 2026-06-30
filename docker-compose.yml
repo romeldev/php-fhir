@@ -1,0 +1,6 @@
+services:
+  builder:
+    build: .
+    volumes:
+      - .:/workspace
+    user: "${UID:-1000}:${GID:-1000}"
