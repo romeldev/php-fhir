@@ -1,0 +1,27 @@
+{
+    "name": "romeldev/php-fhir",
+    "type": "library",
+    "description": "PHP 7.4-compatible FHIR R4 classes generated from official HL7 XSD schemas",
+    "license": "Apache-2.0",
+    "homepage": "https://github.com/romeldev/php-fhir",
+    "authors": [
+        {
+            "name": "RomelDev",
+            "homepage": "https://github.com/romeldev"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*",
+        "ext-libxml": "*",
+        "ext-simplexml": "*",
+        "ext-dom": "*",
+        "ext-xmlreader": "*",
+        "ext-xmlwriter": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "RomelDev\\FHIR\\": "src/"
+        }
+    }
+}
