@@ -5,6 +5,10 @@ generator/composer.lock
 # FHIR XSD schemas (downloaded)
 input/
 
+# Root vendor (only generated when testing locally)
+vendor/
+vendor
+
 # OS files
 .DS_Store
 Thumbs.db

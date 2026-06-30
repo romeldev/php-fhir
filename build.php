@@ -15,6 +15,21 @@ if (!file_exists(__DIR__ . '/input/R4/fhir-base.xsd')) {
     exit(1);
 }
 
+// Ensure output directory exists (generator errors if missing)
+if (!is_dir(__DIR__ . '/src')) {
+    mkdir(__DIR__ . '/src', 0755, true);
+}
+
+// v2.x generator checks for zip presence; create stamp file so it skips download
+$versionList = explode(',', $versions);
+foreach ($versionList as $v) {
+    $v = trim($v);
+    $zipPath = __DIR__ . '/input/' . $v . '.zip';
+    if (!file_exists($zipPath)) {
+        touch($zipPath);
+    }
+}
+
 $cmd = sprintf(
     'php %s --config %s --versions %s --logLevel info --useExisting',
     escapeshellarg($generatorBin),

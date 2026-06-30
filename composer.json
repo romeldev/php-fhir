@@ -21,7 +21,7 @@
     },
     "autoload": {
         "psr-4": {
-            "RomelDev\\FHIR\\": "src/"
+            "RomelDev\\FHIR\\": "src/RomelDev/FHIR/"
         }
     }
 }
